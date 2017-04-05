@@ -1,8 +1,11 @@
-1. some unresolved issue, try 
+1a. some unresolved issue, try 
 mvn dependency:purge-local-repository
 
 If that doesn't work, try remove your local repo on that machine (~/.m2/repository/org/springframework) and run mvn package again.
 
+1b. still some special unresolved issue for anyclass
+ -identify where the class in the jar
+ -then remove the folder in the mvn repository unnder <user folder>/.m2/repository
 
 2.if maven dependency not update in spring project
 
