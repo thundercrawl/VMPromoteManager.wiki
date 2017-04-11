@@ -11,3 +11,7 @@ If that doesn't work, try remove your local repo on that machine (~/.m2/reposito
 
 You can right-click on your project then Maven > Update Snapshots.
 
+
+3. add the controls and setting in spring to user the application.properties
+
+http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#common-application-properties
