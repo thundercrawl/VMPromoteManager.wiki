@@ -14,3 +14,4 @@ ApplicationMaster<-->NodeManager
 Launch containers. Communicate with NodeManagers by using NMClientAsync objects, handling container events by NMClientAsync.CallbackHandler
 
 http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/WritingYarnApplications.html
+http://hadoop.apache.org/docs/current/api/
