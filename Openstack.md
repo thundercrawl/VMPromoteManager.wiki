@@ -15,6 +15,11 @@ FLOATING_RANGE=192.168.1.224/27
 FIXED_RANGE=10.11.12.0/24
 FIXED_NETWORK_SIZE=256
 ADMIN_PASSWORD=passw0rd
+
+
+4.if the devstack failed because dependency
+use easy_install to add the dependency
+easy_install decorator==3.4.0
 DATABASE_PASSWORD=passw0rd
 RABBIT_PASSWORD=passw0rd
 SERVICE_PASSWORD=passw0rd
